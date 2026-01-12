@@ -14,9 +14,9 @@ from telegram.ext import (
 
 # ================= CONFIG =================
 
-BOT_TOKEN =  "8308486223:AAG869uMu06Oy5-3iHeIQ2wvWEbU1FBXGR0"
-ADMIN_ID = 5507710687
-GROUP_ID = -1003551265743
+BOT_TOKEN =  
+ADMIN_ID =
+GROUP_ID = -
 
 ADMIN_CONTACT = "https://t.me/Bloodyego99"
 BOT_LINK = "https://t.me/SiaSiaaa_bot"
@@ -330,3 +330,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
